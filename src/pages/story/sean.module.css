@@ -1,4 +1,4 @@
-.scene-container {
+.scenecontainer {
   position: relative;
   width: 100vw;
   height: 100vh;
@@ -29,7 +29,7 @@
 }
 
 /* ---------- 대화창 ---------- */
-.dialogue-box {
+.dialoguebox {
   --accent: #e0654f;
   position: absolute;
   left: 50%;
@@ -46,16 +46,16 @@
   backdrop-filter: blur(4px);
 }
 
-.dialogue-box[data-speaker="left"] {
+.dialoguebox[data-speaker="left"] {
   --accent: #e0654f;
 }
 
-.dialogue-box[data-speaker="right"] {
+.dialoguebox[data-speaker="right"] {
   --accent: #2f7f86;
 }
 
 /* 이름표 */
-.dialogue-box .name {
+.dialoguebox .name {
   position: absolute;
   top: -1.1rem;
   left: 1.5rem;
@@ -68,7 +68,7 @@
   letter-spacing: 0.02em;
 }
 
-.dialogue-box .text {
+.dialoguebox .text {
   margin: 0;
   font-size: clamp(1.05rem, 2.2vw, 1.35rem);
   line-height: 1.7;
@@ -76,7 +76,7 @@
 }
 
 /* 다음 대사 안내 (Enter) */
-.dialogue-box .hint {
+.dialoguebox .hint {
   position: absolute;
   right: 1.4rem;
   bottom: 0.9rem;
@@ -98,13 +98,13 @@
   .characters img {
     height: 52vh;
   }
-  .dialogue-box {
+  .dialoguebox {
     padding: 2.2rem 1.2rem 1.6rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .dialogue-box .hint {
+  .dialoguebox .hint {
     animation: none;
   }
 }
