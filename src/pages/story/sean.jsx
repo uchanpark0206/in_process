@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useGameStore } from "../zustand/store.jsx";
-import "./sean.css";
+import style from "./sean.module.css";
 export default function DialogueScene() {
   const [index, setIndex] = useState(0);
   const navigate = useNavigate();
